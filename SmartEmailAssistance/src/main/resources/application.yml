@@ -1,0 +1,6 @@
+spring:
+  ai:
+    google:
+      ai:
+        api-key: AIzaSyANMZBnudddOlcKsfTP4kJatPLJc9-nXAE
+        model: gemini-2.5-flash  # you can also try gemini-2.5-pro
